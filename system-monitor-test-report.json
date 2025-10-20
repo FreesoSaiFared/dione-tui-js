@@ -1,0 +1,505 @@
+{
+  "summary": {
+    "total": 13,
+    "passed": 0,
+    "failed": 13,
+    "passRate": "0.00%"
+  },
+  "tests": [
+    {
+      "name": "System Monitor - Normal Load",
+      "startTime": 1760758183547,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758183552,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758186593,
+      "duration": 3046,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Normal Load",
+      "startTime": 1760758183547,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758183552,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758186593,
+      "duration": 3046,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - High CPU",
+      "startTime": 1760758186587,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758186591,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758189630,
+      "duration": 3043,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - High CPU",
+      "startTime": 1760758186587,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758186591,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758189630,
+      "duration": 3043,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Memory Pressure",
+      "startTime": 1760758189625,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758189629,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758192668,
+      "duration": 3043,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Memory Pressure",
+      "startTime": 1760758189625,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758189629,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758192668,
+      "duration": 3043,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Disk Space Warning",
+      "startTime": 1760758192664,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758192667,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758195706,
+      "duration": 3042,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Disk Space Warning",
+      "startTime": 1760758192664,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758192667,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758195706,
+      "duration": 3042,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Network Activity",
+      "startTime": 1760758195702,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758195705,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758198746,
+      "duration": 3044,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Network Activity",
+      "startTime": 1760758195702,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758195705,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758198746,
+      "duration": 3044,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Rapid Refresh",
+      "startTime": 1760758198742,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758198745,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758201786,
+      "duration": 3044,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Rapid Refresh",
+      "startTime": 1760758198742,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758198745,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": [],
+      "endTime": 1760758201786,
+      "duration": 3044,
+      "exitCode": 0
+    },
+    {
+      "name": "System Monitor - Data Consistency",
+      "startTime": 1760758201782,
+      "steps": [
+        {
+          "action": "MAIN MENU",
+          "timestamp": 1760758201785,
+          "success": true
+        }
+      ],
+      "passed": false,
+      "error": "Timeout waiting for pattern: SYSTEM MONITOR",
+      "screenshots": []
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-582Z.txt",
+      "testName": "System Monitor - Normal Load",
+      "timestamp": "2025-10-18T03-29-43-582Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-582Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-584Z.txt",
+      "testName": "System Monitor - Normal Load",
+      "timestamp": "2025-10-18T03-29-43-584Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-584Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-585Z.txt",
+      "testName": "System Monitor - Normal Load",
+      "timestamp": "2025-10-18T03-29-43-585Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-585Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-586Z.txt",
+      "testName": "System Monitor - Normal Load",
+      "timestamp": "2025-10-18T03-29-43-586Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-586Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-586Z.txt",
+      "testName": "System Monitor - Normal Load",
+      "timestamp": "2025-10-18T03-29-43-586Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-586Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Normal Load-2025-10-18T03-29-46-591Z.txt",
+      "testName": "System Monitor - Normal Load",
+      "timestamp": "2025-10-18T03-29-46-591Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Normal Load-2025-10-18T03-29-46-591Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - High CPU-2025-10-18T03-29-46-621Z.txt",
+      "testName": "System Monitor - High CPU",
+      "timestamp": "2025-10-18T03-29-46-621Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - High CPU-2025-10-18T03-29-46-621Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - High CPU-2025-10-18T03-29-46-623Z.txt",
+      "testName": "System Monitor - High CPU",
+      "timestamp": "2025-10-18T03-29-46-623Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - High CPU-2025-10-18T03-29-46-623Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - High CPU-2025-10-18T03-29-46-624Z.txt",
+      "testName": "System Monitor - High CPU",
+      "timestamp": "2025-10-18T03-29-46-624Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - High CPU-2025-10-18T03-29-46-624Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - High CPU-2025-10-18T03-29-46-624Z.txt",
+      "testName": "System Monitor - High CPU",
+      "timestamp": "2025-10-18T03-29-46-624Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - High CPU-2025-10-18T03-29-46-624Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - High CPU-2025-10-18T03-29-46-626Z.txt",
+      "testName": "System Monitor - High CPU",
+      "timestamp": "2025-10-18T03-29-46-626Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - High CPU-2025-10-18T03-29-46-626Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - High CPU-2025-10-18T03-29-49-629Z.txt",
+      "testName": "System Monitor - High CPU",
+      "timestamp": "2025-10-18T03-29-49-629Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - High CPU-2025-10-18T03-29-49-629Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-660Z.txt",
+      "testName": "System Monitor - Memory Pressure",
+      "timestamp": "2025-10-18T03-29-49-660Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-660Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-662Z.txt",
+      "testName": "System Monitor - Memory Pressure",
+      "timestamp": "2025-10-18T03-29-49-662Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-662Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-662Z.txt",
+      "testName": "System Monitor - Memory Pressure",
+      "timestamp": "2025-10-18T03-29-49-662Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-662Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-664Z.txt",
+      "testName": "System Monitor - Memory Pressure",
+      "timestamp": "2025-10-18T03-29-49-664Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-664Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-52-667Z.txt",
+      "testName": "System Monitor - Memory Pressure",
+      "timestamp": "2025-10-18T03-29-52-667Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-52-667Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-699Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-52-699Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-699Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-701Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-52-701Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-701Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-702Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-52-702Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-702Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-702Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-52-702Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-702Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-703Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-52-703Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-703Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-703Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-52-703Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-703Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-55-705Z.txt",
+      "testName": "System Monitor - Disk Space Warning",
+      "timestamp": "2025-10-18T03-29-55-705Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-55-705Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-737Z.txt",
+      "testName": "System Monitor - Network Activity",
+      "timestamp": "2025-10-18T03-29-55-737Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-737Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-740Z.txt",
+      "testName": "System Monitor - Network Activity",
+      "timestamp": "2025-10-18T03-29-55-740Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-740Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-740Z.txt",
+      "testName": "System Monitor - Network Activity",
+      "timestamp": "2025-10-18T03-29-55-740Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-740Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-741Z.txt",
+      "testName": "System Monitor - Network Activity",
+      "timestamp": "2025-10-18T03-29-55-741Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-741Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-741Z.txt",
+      "testName": "System Monitor - Network Activity",
+      "timestamp": "2025-10-18T03-29-55-741Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-741Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Network Activity-2025-10-18T03-29-58-745Z.txt",
+      "testName": "System Monitor - Network Activity",
+      "timestamp": "2025-10-18T03-29-58-745Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Network Activity-2025-10-18T03-29-58-745Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-778Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-29-58-778Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-778Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-780Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-29-58-780Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-780Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-781Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-29-58-781Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-781Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-781Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-29-58-781Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-781Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-782Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-29-58-782Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-782Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-782Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-29-58-782Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-782Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Rapid Refresh-2025-10-18T03-30-01-785Z.txt",
+      "testName": "System Monitor - Rapid Refresh",
+      "timestamp": "2025-10-18T03-30-01-785Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Rapid Refresh-2025-10-18T03-30-01-785Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-815Z.txt",
+      "testName": "System Monitor - Data Consistency",
+      "timestamp": "2025-10-18T03-30-01-815Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-815Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-818Z.txt",
+      "testName": "System Monitor - Data Consistency",
+      "timestamp": "2025-10-18T03-30-01-818Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-818Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-818Z.txt",
+      "testName": "System Monitor - Data Consistency",
+      "timestamp": "2025-10-18T03-30-01-818Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-818Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-819Z.txt",
+      "testName": "System Monitor - Data Consistency",
+      "timestamp": "2025-10-18T03-30-01-819Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-819Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-819Z.txt",
+      "testName": "System Monitor - Data Consistency",
+      "timestamp": "2025-10-18T03-30-01-819Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-819Z.txt"
+    },
+    {
+      "filename": "screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-820Z.txt",
+      "testName": "System Monitor - Data Consistency",
+      "timestamp": "2025-10-18T03-30-01-820Z",
+      "filepath": "/opt/Dione/dione-tui-js/screenshots/screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-820Z.txt"
+    }
+  ],
+  "timestamp": "2025-10-18T03:30:04.820Z",
+  "systemAnalysis": {
+    "performanceIssues": [],
+    "uiRenderingIssues": [],
+    "dataConsistencyIssues": [
+      {
+        "test": "System Monitor - Data Consistency",
+        "error": "Timeout waiting for pattern: SYSTEM MONITOR"
+      }
+    ],
+    "stressTestResults": {
+      "rapidRefresh": {
+        "passed": false,
+        "stepsCompleted": 0
+      }
+    }
+  }
+}

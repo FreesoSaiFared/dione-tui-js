@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "total": 6,
+    "passed": 2,
+    "failed": 4,
+    "passRate": "33.33%"
+  },
+  "results": [
+    {
+      "testName": "Menu Navigation",
+      "passed": true,
+      "exitCode": 0,
+      "output": "Starting Dione TUI (Basic Version)...\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nMAIN MENU\n\n  1. Package Manager\n  2. System Monitor\n\nSelect an option (1-2):\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20G2\r\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nSYSTEM MONITOR\n\nCPU Usage:      [█████████░░░░░░░░░░░] 44.5%\nCores:          4\n\nMemory Usage:   🟢[██████████░░░░░░░░░░] 51.7%\n                4.14 GB / 8 GB\n\nDisk Usage:     🟢[██████████░░░░░░░░░░] 52.0%\n                52.02 GB / 100 GB\n\nNetwork:        ↓ 1.81 MB/s ↑ 417.21 KB/s\n\nUptime:         20378d 3h 28m\n\nCommands:\n  r     Refresh system information\n  m     Back to main menu\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20Gm\r\nq\r\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nMAIN MENU\n\n  1. Package Manager\n  2. System Monitor\n\nSelect an option (1-2):\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20G\nGoodbye! 👋\n",
+      "inputsSent": 3,
+      "actualInputs": 3
+    },
+    {
+      "testName": "Package Management",
+      "passed": false,
+      "exitCode": 0,
+      "output": "Starting Dione TUI (Basic Version)...\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nMAIN MENU\n\n  1. Package Manager\n  2. System Monitor\n\nSelect an option (1-2):\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20G1\r\n2\r\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nPACKAGE MANAGER\n\nNum | Package Name         | Version | Description           | Status\n--------------------------------------------------------------------------------\n  1 | ► dione-core           | 1.0.0    | Core Dione functiona  | INSTALLED ✓\n  2 |   dione-ui             | 2.1.0    | UI components for Di  | AVAILABLE\n  3 |   dione-cli            | 1.5.0    | Command line interfa  | INSTALLED ✓\n  4 |   dione-dev            | 0.9.0    | Development tools     | AVAILABLE\n  5 |   dione-database       | 1.2.3    | Database integration  | AVAILABLE\n\nCommands:\n  [1-5] Select package by number\n  n     Next package\n  p     Previous package\n  i     Install selected package\n  r     Refresh package list\n  m     Back to main menu\n\nCurrently selected: dione-core\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20G\nGoodbye! 👋\n",
+      "inputsSent": 5,
+      "actualInputs": 2
+    },
+    {
+      "testName": "System Monitor",
+      "passed": true,
+      "exitCode": 0,
+      "output": "Starting Dione TUI (Basic Version)...\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nMAIN MENU\n\n  1. Package Manager\n  2. System Monitor\n\nSelect an option (1-2):\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20G2\r\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nSYSTEM MONITOR\n\nCPU Usage:      🔴[███████████████████░] 94.6%\nCores:          4\n\nMemory Usage:   🟢[████████████░░░░░░░░] 60.4%\n                4.83 GB / 8 GB\n\nDisk Usage:     🟢[███████████░░░░░░░░░] 55.5%\n                55.47 GB / 100 GB\n\nNetwork:        ↓ 83.02 KB/s ↑ 227.72 KB/s\n\nUptime:         20378d 3h 28m\n\nCommands:\n  r     Refresh system information\n  m     Back to main menu\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20Gr\r\nSystem information refreshed!\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nSYSTEM MONITOR\n\nCPU Usage:      [████████░░░░░░░░░░░░] 37.8%\nCores:          4\n\nMemory Usage:   🟢[███████████░░░░░░░░░] 54.9%\n                4.39 GB / 8 GB\n\nDisk Usage:     🟢[███████████░░░░░░░░░] 55.3%\n                55.29 GB / 100 GB\n\nNetwork:        ↓ 483.04 KB/s ↑ 417.84 KB/s\n\nUptime:         20378d 3h 28m\n\nCommands:\n  r     Refresh system information\n  m     Back to main menu\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20Gm\r\nq\r\n================================================================================\n           DIONE PACKAGE MANAGER - TUI (Basic Version)\n================================================================================\n\nMAIN MENU\n\n  1. Package Manager\n  2. System Monitor\n\nSelect an option (1-2):\n\n--------------------------------------------------------------------------------\nType q to quit anytime\n================================================================================\n\u001b[1G\u001b[0J\nEnter your choice: \u001b[20G\nGoodbye! 👋\n",
+      "inputsSent": 4,
+      "actualInputs": 4
+    },
+    {
+      "testName": "Basic Start",
+      "passed": false,
+      "exitCode": 1,
+      "output": "",
+      "inputsSent": 1,
+      "actualInputs": 0
+    },
+    {
+      "testName": "dione-tui-js-startup",
+      "performance": {
+        "startupTime": -1,
+        "error": "Command timeout after 5000ms"
+      }
+    },
+    {
+      "testName": "dione-tui-startup",
+      "performance": {
+        "startupTime": 296,
+        "withinThreshold": true
+      }
+    }
+  ],
+  "timestamp": "2025-10-18T03:29:13.187Z"
+}

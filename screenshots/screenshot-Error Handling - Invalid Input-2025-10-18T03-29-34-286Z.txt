@@ -1,0 +1,9 @@
+Starting Dione TUI (Basic Version)...
+================================================================================
+           DIONE PACKAGE MANAGER - TUI (Basic Version)
+================================================================================
+
+MAIN MENU
+
+  1. Package Manager
+  2. System Monitor

@@ -1,0 +1,135 @@
+================================================================================
+DIONE TUI UI TEST REPORT
+================================================================================
+Generated: 2025-10-18T03:30:04.820Z
+Total Tests: 13
+Passed: 0
+Failed: 13
+Pass Rate: 0.00%
+
+TEST DETAILS:
+--------------------------------------------------------------------------------
+Test: System Monitor - Normal Load
+Status: FAILED
+Duration: 3046ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Normal Load
+Status: FAILED
+Duration: 3046ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - High CPU
+Status: FAILED
+Duration: 3043ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - High CPU
+Status: FAILED
+Duration: 3043ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Memory Pressure
+Status: FAILED
+Duration: 3043ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Memory Pressure
+Status: FAILED
+Duration: 3043ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Disk Space Warning
+Status: FAILED
+Duration: 3042ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Disk Space Warning
+Status: FAILED
+Duration: 3042ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Network Activity
+Status: FAILED
+Duration: 3044ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Network Activity
+Status: FAILED
+Duration: 3044ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Rapid Refresh
+Status: FAILED
+Duration: 3044ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Rapid Refresh
+Status: FAILED
+Duration: 3044ms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+Test: System Monitor - Data Consistency
+Status: FAILED
+Duration: undefinedms
+Error: Timeout waiting for pattern: SYSTEM MONITOR
+Steps: 1
+
+SCREENSHOTS:
+--------------------------------------------------------------------------------
+screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-582Z.txt - System Monitor - Normal Load
+screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-584Z.txt - System Monitor - Normal Load
+screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-585Z.txt - System Monitor - Normal Load
+screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-586Z.txt - System Monitor - Normal Load
+screenshot-System Monitor - Normal Load-2025-10-18T03-29-43-586Z.txt - System Monitor - Normal Load
+screenshot-System Monitor - Normal Load-2025-10-18T03-29-46-591Z.txt - System Monitor - Normal Load
+screenshot-System Monitor - High CPU-2025-10-18T03-29-46-621Z.txt - System Monitor - High CPU
+screenshot-System Monitor - High CPU-2025-10-18T03-29-46-623Z.txt - System Monitor - High CPU
+screenshot-System Monitor - High CPU-2025-10-18T03-29-46-624Z.txt - System Monitor - High CPU
+screenshot-System Monitor - High CPU-2025-10-18T03-29-46-624Z.txt - System Monitor - High CPU
+screenshot-System Monitor - High CPU-2025-10-18T03-29-46-626Z.txt - System Monitor - High CPU
+screenshot-System Monitor - High CPU-2025-10-18T03-29-49-629Z.txt - System Monitor - High CPU
+screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-660Z.txt - System Monitor - Memory Pressure
+screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-662Z.txt - System Monitor - Memory Pressure
+screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-662Z.txt - System Monitor - Memory Pressure
+screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-49-664Z.txt - System Monitor - Memory Pressure
+screenshot-System Monitor - Memory Pressure-2025-10-18T03-29-52-667Z.txt - System Monitor - Memory Pressure
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-699Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-701Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-702Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-702Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-703Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-52-703Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Disk Space Warning-2025-10-18T03-29-55-705Z.txt - System Monitor - Disk Space Warning
+screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-737Z.txt - System Monitor - Network Activity
+screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-740Z.txt - System Monitor - Network Activity
+screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-740Z.txt - System Monitor - Network Activity
+screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-741Z.txt - System Monitor - Network Activity
+screenshot-System Monitor - Network Activity-2025-10-18T03-29-55-741Z.txt - System Monitor - Network Activity
+screenshot-System Monitor - Network Activity-2025-10-18T03-29-58-745Z.txt - System Monitor - Network Activity
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-778Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-780Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-781Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-781Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-782Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-29-58-782Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Rapid Refresh-2025-10-18T03-30-01-785Z.txt - System Monitor - Rapid Refresh
+screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-815Z.txt - System Monitor - Data Consistency
+screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-818Z.txt - System Monitor - Data Consistency
+screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-818Z.txt - System Monitor - Data Consistency
+screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-819Z.txt - System Monitor - Data Consistency
+screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-819Z.txt - System Monitor - Data Consistency
+screenshot-System Monitor - Data Consistency-2025-10-18T03-30-01-820Z.txt - System Monitor - Data Consistency
+================================================================================
